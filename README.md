@@ -1,16 +1,124 @@
-# Diario de Viaje
-​
-Bienvenido a nuestro diario de viaje, donde compartimos experiencias y recomendaciones de diferentes destinos turísticos.
-​
-## Destinos
-​
-- [Viaje a París](Entradas/Paris.md): Descubre la ciudad del amor, con su icónica Torre Eiffel y maravillosos museos.
-- [Viaje a Roma](Entradas/Roma.md): Explora la historia y la cultura de la capital italiana.
-- [Viaje a Moscu](Entradas/Moscu.md): Sumérgete en la vibrante cultura Rusa y su increible arquitectura.
-- [Viaje a Rumania](Entradas/Rumania.md): Encuentra el pais de dracula y investiga su castillo.
-- [Viaje a Londres](Entradas/Londres.md): investiga por tu cuenta El big ben y distintos paseos en bus de dos pisos.
-- [Viaje a Miami](Entradas/Miami.md): Ve a las playas soleadas de Miami y investiga lugares de tus series favoritas.
-- [Viaje a Manchester](Entradas/Manchester.md): entra en la ciudad norte de uk y ve como su mascota o representante animal es la abeja.
-- etc.
-​
-¡Esperamos que disfruten de nuestros relatos y encuentren inspiración para sus próximas aventuras!
+# Diario de viaje — práctica de Git y Markdown
+
+Diario de viaje escrito en **Markdown** con siete destinos: París, Roma, Moscú, Rumania, Londres, Miami y Manchester. Más que el contenido, el objetivo era practicar un **flujo de trabajo con Git y GitHub**: una rama por destino, commits atómicos por cada sección de la entrada y un pull request para integrar cada rama.
+
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7_ramas-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-7_pull_requests-181717?style=flat-square&logo=github&logoColor=white)
+![Commits](https://img.shields.io/github/commit-activity/t/Eidan210/Diario_De_Viaje?style=flat-square&label=commits)
+
+## El problema
+
+Trabajar solo sobre `main` con commits enormes hace imposible revisar o revertir cambios concretos. El ejercicio consistía en construir un documento colaborativo como se hace en un equipo real: cada destino en su propia rama, cada sección en su propio commit con un mensaje descriptivo, e integración mediante pull requests.
+
+## Tecnologías
+
+| Tecnología | Para qué se usa |
+| :--- | :--- |
+| **Git** | Ramas por destino, commits atómicos y fusiones. |
+| **GitHub** | 7 pull requests, uno por rama. |
+| **Markdown** | Entradas con títulos, bloques, listas, enlaces e imágenes. |
+| **Gitmoji + commits semánticos** | Mensajes del tipo `docs: :memo: Se añade descripcion del destino`. |
+
+## Funciones clave
+
+- **7 entradas de viaje**, cada una con título, descripción, recomendaciones, imagen y datos curiosos.
+- **Una rama por destino:** `Paris`, `Roma`, `Moscu`, `Rumania`, `Londres`, `Miami` y `Manchester`.
+- **Commits atómicos:** cada sección de una entrada es un commit independiente, unos 5 por destino y 45 en total.
+- **Índice navegable** en este README, con un enlace a cada entrada.
+
+### Destinos
+
+| Destino | Entrada |
+| :--- | :--- |
+| París | [Entradas/Paris.md](Entradas/Paris.md): la Torre Eiffel, los Campos Elíseos y cómo moverse por los distritos. |
+| Roma | [Entradas/Roma.md](Entradas/Roma.md): historia y cultura de la capital italiana. |
+| Moscú | [Entradas/Moscu.md](Entradas/Moscu.md): cultura rusa y arquitectura. |
+| Rumania | [Entradas/Rumania.md](Entradas/Rumania.md): el país de Drácula y su castillo. |
+| Londres | [Entradas/Londres.md](Entradas/Londres.md): el Big Ben y los paseos en autobús de dos pisos. |
+| Miami | [Entradas/Miami.md](Entradas/Miami.md): playas y lugares de series conocidas. |
+| Manchester | [Entradas/Manchester.md](Entradas/Manchester.md): la ciudad de la abeja, la música y el fútbol. |
+
+## Evidencias
+
+Historial del repositorio, con los commits de cada rama agrupados: los 7 destinos se escribieron en su rama y al final se integraron en orden con sus pull requests.
+
+```mermaid
+gitGraph
+    commit id: "Initial commit"
+    branch Londres
+    commit id: "L: título + descripción"
+    commit id: "L: recomendaciones + imagen"
+    commit id: "L: datos curiosos"
+    checkout main
+    branch Manchester
+    commit id: "Ma: título + descripción"
+    commit id: "Ma: recomendaciones + imagen"
+    commit id: "Ma: datos curiosos"
+    checkout main
+    branch Miami
+    commit id: "Mi: título + descripción"
+    commit id: "Mi: recomendaciones + imagen"
+    commit id: "Mi: datos curiosos"
+    checkout main
+    branch Moscu
+    commit id: "Mo: título + descripción"
+    commit id: "Mo: recomendaciones + imagen"
+    commit id: "Mo: datos curiosos"
+    checkout main
+    branch Paris
+    commit id: "P: título + descripción"
+    commit id: "P: recomendaciones + imagen"
+    commit id: "P: datos curiosos"
+    checkout main
+    branch Roma
+    commit id: "R: título + descripción"
+    commit id: "R: recomendaciones + imagen"
+    commit id: "R: datos curiosos"
+    checkout main
+    branch Rumania
+    commit id: "Ru: título + descripción"
+    commit id: "Ru: recomendaciones + imagen"
+    commit id: "Ru: datos curiosos"
+    checkout main
+    merge Londres id: "PR #1"
+    merge Manchester id: "PR #2"
+    merge Miami id: "PR #3"
+    merge Moscu id: "PR #4"
+    merge Paris id: "PR #5"
+    merge Roma id: "PR #6"
+    merge Rumania id: "PR #7"
+```
+
+Para verlo completo en tu copia local:
+
+```bash
+git log --oneline --graph --all
+```
+
+## Instalación y uso
+
+```bash
+git clone https://github.com/Eidan210/Diario_De_Viaje.git
+cd Diario_De_Viaje
+git branch -a          # las 7 ramas de destino
+```
+
+Lee las entradas directamente en GitHub (el Markdown se renderiza con sus imágenes) o en cualquier editor Markdown.
+
+```text
+Diario_De_Viaje/
+├── README.md        # Índice del diario
+└── Entradas/        # Una entrada .md por destino
+```
+
+## Aprendizajes
+
+- **Trabajar con ramas por funcionalidad** e integrarlas con pull requests en lugar de commitear directo a `main`.
+- **Hacer commits atómicos** con mensajes que describen un único cambio, de modo que el historial se lee como un registro de lo hecho.
+- **Escribir Markdown** con estructura: títulos, bloques, listas, enlaces relativos e imágenes.
+- **Leer y navegar el historial** de un repositorio con varias ramas.
+
+---
+
+Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)).
