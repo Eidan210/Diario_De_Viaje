@@ -1,11 +1,32 @@
-# Diario de viaje — práctica de Git y Markdown
+<div align="center">
+
+<a href="https://eidan210.github.io/portafolio-junior/">
+  <img src="docs/assets/banner.svg" alt="Diario de viaje" width="100%"/>
+</a>
+
+<br/>
+
+![Markdown](https://img.shields.io/badge/Markdown-B23C17?style=for-the-badge&logo=markdown&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7_ramas-B23C17?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-7_pull_requests-B23C17?style=for-the-badge&logo=github&logoColor=white)
+
+**Un diario en Markdown escrito con un flujo de Git real.**<br/>
+Ramas por destino, commits atómicos y pull requests.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Diario de viaje escrito en **Markdown** con siete destinos: París, Roma, Moscú, Rumania, Londres, Miami y Manchester. Más que el contenido, el objetivo era practicar un **flujo de trabajo con Git y GitHub**: una rama por destino, commits atómicos por cada sección de la entrada y un pull request para integrar cada rama.
-
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-![Git](https://img.shields.io/badge/Git-7_ramas-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-7_pull_requests-181717?style=flat-square&logo=github&logoColor=white)
-![Commits](https://img.shields.io/github/commit-activity/t/Eidan210/Diario_De_Viaje?style=flat-square&label=commits)
 
 ## El problema
 
@@ -119,6 +140,7 @@ Diario_De_Viaje/
 - **Escribir Markdown** con estructura: títulos, bloques, listas, enlaces relativos e imágenes.
 - **Leer y navegar el historial** de un repositorio con varias ramas.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)).
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
