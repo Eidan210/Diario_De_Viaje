@@ -28,6 +28,8 @@ Ramas por destino, commits atómicos y pull requests.
 
 Diario de viaje escrito en **Markdown** con siete destinos: París, Roma, Moscú, Rumania, Londres, Miami y Manchester. Más que el contenido, el objetivo era practicar un **flujo de trabajo con Git y GitHub**: una rama por destino, commits atómicos por cada sección de la entrada y un pull request para integrar cada rama.
 
+<img src="docs/assets/flow.svg" alt="Rama por destino, commits atómicos, pull request e integración en main" width="100%"/>
+
 ## El problema
 
 Trabajar solo sobre `main` con commits enormes hace imposible revisar o revertir cambios concretos. El ejercicio consistía en construir un documento colaborativo como se hace en un equipo real: cada destino en su propia rama, cada sección en su propio commit con un mensaje descriptivo, e integración mediante pull requests.
@@ -43,10 +45,17 @@ Trabajar solo sobre `main` con commits enormes hace imposible revisar o revertir
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Entradas, ramas por destino, commits atómicos e índice" width="100%"/>
+
+<details>
+<summary><b>Ver el detalle</b></summary>
+
 - **7 entradas de viaje**, cada una con título, descripción, recomendaciones, imagen y datos curiosos.
 - **Una rama por destino:** `Paris`, `Roma`, `Moscu`, `Rumania`, `Londres`, `Miami` y `Manchester`.
 - **Commits atómicos:** cada sección de una entrada es un commit independiente, unos 5 por destino y 45 en total.
 - **Índice navegable** en este README, con un enlace a cada entrada.
+
+</details>
 
 ### Destinos
 
